@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,10 +7,10 @@
   <meta name="description" content="Privacy Policy for Snippy for macOS — 100% local on-device processing, zero data collection, macOS App Sandbox, and Apple StoreKit 2 billing." />
   <title>Snippy for macOS — Privacy Policy</title>
   <link rel="icon" type="image/png" href="./assets/snippy-favicon.png" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<body data-page="privacy">
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
   <div class="page">
     <header class="site-header">
@@ -18,44 +18,61 @@
         <img class="brand-icon" src="./assets/snippy-icon.png" alt="Snippy app icon" width="28" height="28" />
         <span>Snippy</span>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="./index.html">Support</a>
-        <a href="./privacy.html" aria-current="page">Privacy</a>
-        <a href="mailto:manao290495@gmail.com">Contact</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav" aria-label="Primary">
+          <a href="./index.html" data-i18n="nav_support">Support</a>
+          <a href="./privacy.html" aria-current="page" data-i18n="nav_privacy">Privacy</a>
+          <a href="mailto:manao290495@gmail.com?subject=Snippy%20for%20macOS%20Support" data-open-support-dialog data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="lang-switcher">
+          <button type="button" class="lang-trigger" id="lang-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span id="lang-current-label">EN</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <ul class="lang-menu" id="lang-menu" role="menu" hidden></ul>
+        </div>
+      </div>
     </header>
 
     <main id="main-content">
       <section class="masthead">
         <img class="masthead-icon" src="./assets/snippy-icon.png" alt="Snippy for macOS icon" width="80" height="80" />
         <div>
-          <p class="masthead-meta">Effective December 8, 2026 · Bundle ID: com.snippy.mac</p>
-          <h1>Privacy Policy</h1>
-          <p class="lead">
+          <p class="masthead-meta" data-i18n="p_meta">Effective December 8, 2026 · Bundle ID: com.snippy.mac</p>
+          <h1 data-i18n="p_title">Privacy Policy</h1>
+          <p class="lead" data-i18n="p_lead">
             Snippy is designed to work completely offline. Screen captures, annotations, floating pins, and 9-language OCR indexing run strictly on your Mac inside the macOS App Sandbox.
           </p>
         </div>
       </section>
 
       <section class="section" aria-labelledby="disclosure-heading">
-        <h2 class="section-title" id="disclosure-heading">App Privacy Disclosure Summary</h2>
+        <h2 class="section-title" id="disclosure-heading" data-i18n="sec_disclosure">App Privacy Disclosure Summary</h2>
         <table class="disclosure-table">
           <tbody>
             <tr>
-              <th scope="row">Data Linked to You</th>
-              <td><span class="status-tag">None</span> — No account required</td>
+              <th scope="row" data-i18n="disc1_k">Data Linked to You</th>
+              <td data-i18n-html="disc1_v"><span class="status-tag">None</span> — No account required</td>
             </tr>
             <tr>
-              <th scope="row">Data Not Linked to You</th>
-              <td><span class="status-tag">None</span> — Zero analytics, telemetry, or crash SDKs</td>
+              <th scope="row" data-i18n="disc2_k">Data Not Linked to You</th>
+              <td data-i18n-html="disc2_v"><span class="status-tag">None</span> — Zero analytics, telemetry, or crash SDKs</td>
             </tr>
             <tr>
-              <th scope="row">Image &amp; OCR Processing</th>
-              <td><span class="status-tag">100% On-Device</span> — Apple Silicon local inference only</td>
+              <th scope="row" data-i18n-html="disc3_k">Image &amp; OCR Processing</th>
+              <td data-i18n-html="disc3_v"><span class="status-tag">100% On-Device</span> — Apple Silicon local inference only</td>
             </tr>
             <tr>
-              <th scope="row">Purchases &amp; Billing</th>
-              <td><span class="status-tag">Apple StoreKit 2</span> — Processed directly by Apple</td>
+              <th scope="row" data-i18n-html="disc4_k">Purchases &amp; Billing</th>
+              <td data-i18n-html="disc4_v"><span class="status-tag">Apple StoreKit 2</span> — Processed directly by Apple</td>
             </tr>
           </tbody>
         </table>
@@ -65,68 +82,92 @@
         <article class="policy-clause">
           <div class="clause-num">01</div>
           <div>
-            <h2>On-Device Processing Only</h2>
-            <p>
-              Snippy performs screen capture, window boundary detection, in-place annotations, pixel loupe inspection, floating desktop pins, and 9-language PP-OCRv5 text recognition exclusively on your Apple Silicon Mac. No screenshots, OCR text, clipboard contents, or usage activity are transmitted to any external server.
-            </p>
+            <h2 data-i18n="c1_t">On-Device Processing Only</h2>
+            <div data-i18n-html="c1_b">
+              <p>Snippy performs screen capture, window boundary detection, in-place annotations, pixel loupe inspection, floating desktop pins, and 9-language PP-OCRv5 text recognition exclusively on your Apple Silicon Mac. No screenshots, OCR text, clipboard contents, or usage activity are transmitted to any external server.</p>
+            </div>
           </div>
         </article>
 
         <article class="policy-clause">
           <div class="clause-num">02</div>
           <div>
-            <h2>No Personal Data or Tracking SDKs</h2>
-            <p>
-              Snippy does not collect, log, rent, sell, or share personal information, IP addresses, hardware identifiers, crash diagnostics, or behavioral telemetry. The application bundles zero third-party analytics, attribution, or advertising libraries.
-            </p>
+            <h2 data-i18n="c2_t">No Personal Data or Tracking SDKs</h2>
+            <div data-i18n-html="c2_b">
+              <p>Snippy does not collect, log, rent, sell, or share personal information, IP addresses, hardware identifiers, crash diagnostics, or behavioral telemetry. The application bundles zero third-party analytics, attribution, or advertising libraries.</p>
+            </div>
           </div>
         </article>
 
         <article class="policy-clause">
           <div class="clause-num">03</div>
           <div>
-            <h2>System Permissions &amp; Local Storage</h2>
-            <p>Snippy runs inside the macOS App Sandbox and requests only what is strictly required for screen capture:</p>
-            <ul>
-              <li><strong>Screen &amp; System Audio Recording:</strong> Used solely to capture pixels locally when you trigger an area, window, full-screen, or scrolling screenshot.</li>
-              <li><strong>Sandboxed Recent Cache:</strong> Recent captures and offline search tokens are stored inside your private App Sandbox container. Unpinned items expire automatically after 24 hours, and all items can be deleted anytime.</li>
-              <li><strong>User-Selected Save Folders:</strong> Files are written outside the container only when you explicitly pick a folder in macOS Save dialogs.</li>
-              <li><strong>No Accessibility Access:</strong> Global shortcuts rely on native Carbon Hotkeys and never read keystrokes inside other applications.</li>
-            </ul>
+            <h2 data-i18n-html="c3_t">System Permissions &amp; Local Storage</h2>
+            <div data-i18n-html="c3_b">
+              <p>Snippy runs inside the macOS App Sandbox and requests only what is strictly required for screen capture:</p>
+              <ul>
+                <li><strong>Screen &amp; System Audio Recording:</strong> Used solely to capture pixels locally when you trigger an area, window, full-screen, or scrolling screenshot.</li>
+                <li><strong>Sandboxed Recent Cache:</strong> Recent captures and offline search tokens are stored inside your private App Sandbox container. Unpinned items expire automatically after 24 hours, and all items can be deleted anytime.</li>
+                <li><strong>User-Selected Save Folders:</strong> Files are written outside the container only when you explicitly pick a folder in macOS Save dialogs.</li>
+                <li><strong>No Accessibility Access:</strong> Global shortcuts rely on native Carbon Hotkeys and never read keystrokes inside other applications.</li>
+              </ul>
+            </div>
           </div>
         </article>
 
         <article class="policy-clause">
           <div class="clause-num">04</div>
           <div>
-            <h2>In-App Purchases (Apple StoreKit 2)</h2>
-            <p>
-              Optional <strong>Snippy Pro</strong> one-time purchases (<code>com.snippy.mac.pro.lifetime</code>), Family Sharing entitlements, purchase restoration, and refund requests are processed directly by Apple via the Mac App Store and StoreKit 2. Snippy receives only Apple's locally verified cryptographic transaction entitlement and never accesses your payment card, billing address, or Apple Account credentials.
-            </p>
+            <h2 data-i18n="c4_t">In-App Purchases (Apple StoreKit 2)</h2>
+            <div data-i18n-html="c4_b">
+              <p>Optional <strong>Snippy Pro</strong> one-time purchases (<code>com.snippy.mac.pro.lifetime</code>), Family Sharing entitlements, purchase restoration, and refund requests are processed directly by Apple via the Mac App Store and StoreKit 2. Snippy receives only Apple's locally verified cryptographic transaction entitlement and never accesses your payment card, billing address, or Apple Account credentials.</p>
+            </div>
           </div>
         </article>
 
         <article class="policy-clause">
           <div class="clause-num">05</div>
           <div>
-            <h2>Support Inquiries &amp; Contact</h2>
-            <p>
-              If you contact us at <a href="mailto:manao290495@gmail.com">manao290495@gmail.com</a>, your email address and any system details you choose to include are used solely to help resolve your support question.
-            </p>
-            <p><a href="./index.html">← Return to Snippy Support</a></p>
+            <h2 data-i18n-html="c5_t">Support Inquiries &amp; Contact</h2>
+            <div data-i18n-html="c5_b">
+              <p>If you contact us at <a href="mailto:manao290495@gmail.com">manao290495@gmail.com</a>, your email address and any system details you choose to include are used solely to help resolve your support question.</p>
+              <p><a href="./index.html">← Return to Snippy Support</a></p>
+            </div>
           </div>
         </article>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>© 2026 Snippy for macOS</span>
+      <span data-i18n="footer_copy">© 2026 Snippy for macOS</span>
       <div class="footer-nav">
-        <a href="./index.html">Support</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>
-        <a href="mailto:manao290495@gmail.com">manao290495@gmail.com</a>
+        <a href="./index.html" data-i18n="nav_support">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer" data-i18n="footer_eula">Apple Standard EULA</a>
+        <a href="mailto:manao290495@gmail.com" data-open-support-dialog>manao290495@gmail.com</a>
       </div>
     </footer>
   </div>
+
+  <dialog id="support-dialog" class="support-dialog" closedby="any" aria-labelledby="dlg-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h2 id="dlg-title" data-i18n="dlg_title">Contact Snippy Support</h2>
+        <button type="button" class="dialog-close" aria-label="Close">×</button>
+      </div>
+      <p class="dialog-desc" data-i18n="dlg_desc">
+        Choose how you would like to reach us. Please include your macOS version, Mac model, and Snippy build from Preferences → About.
+      </p>
+      <div class="dialog-email-row">
+        <span class="dialog-email-text">manao290495@gmail.com</span>
+        <button type="button" class="copy-btn" data-copy-email data-i18n="btn_copy">Copy</button>
+      </div>
+      <div class="dialog-actions">
+        <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=manao290495@gmail.com&amp;su=Snippy%20for%20macOS%20Support" target="_blank" rel="noopener noreferrer" data-i18n="dlg_gmail">Compose in Gmail</a>
+        <a class="btn btn-secondary" href="mailto:manao290495@gmail.com?subject=Snippy%20for%20macOS%20Support" data-i18n="dlg_mail">Open Mail App</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./i18n.js?v=4"></script>
 </body>
 </html>
