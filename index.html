@@ -4,193 +4,164 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="Official support, documentation, and FAQ for Snippy for macOS — native Apple Silicon screenshot, in-place annotation, floating pins, and 9-language offline OCR." />
-  <title>Snippy for macOS — Support &amp; Guide</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%232563eb'/%3E%3Cpath d='M44 37.5C40 39 36.5 39 33 32C29.5 25 26 19 19 19C13.5 19 10 23 10 32C10 41 13.5 45 19 45C26 45 29.5 39 33 32C36.5 25 40 25 44 26.5' fill='none' stroke='white' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta name="description" content="Official support and reference manual for Snippy for macOS — Apple Silicon screenshot capture, in-place annotation, floating pins, and 9-language offline OCR." />
+  <title>Snippy for macOS — Support</title>
+  <link rel="icon" type="image/png" href="./assets/snippy-favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="container">
-    <header class="topbar">
+  <div class="page">
+    <header class="site-header">
       <a class="brand" href="./index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 64 64" fill="none">
-            <path d="M51 39.5C46 41.2 42 41.2 37.5 32C33 22.8 28.5 16 20 16C13.2 16 9 20.8 9 32C9 43.2 13.2 48 20 48C28.5 48 33 41.2 37.5 32C42 22.8 46 22.8 51 24.5" stroke="white" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </span>
+        <img class="brand-icon" src="./assets/snippy-icon.png" alt="Snippy app icon" width="28" height="28" />
         <span>Snippy</span>
-        <span class="brand-badge">v1.3.0 · macOS 14+</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <nav class="nav" aria-label="Primary">
         <a href="./index.html" aria-current="page">Support</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="mailto:manao290495@gmail.com">Email Support</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="mailto:manao290495@gmail.com">Contact</a>
       </nav>
     </header>
 
     <main id="main-content">
-      <section class="hero">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Apple Silicon Native · Zero Telemetry
-          </div>
-          <h1>Fast, Private Screenshots for Mac.</h1>
-          <p class="hero-lead">
-            Capture any region at Retina sharpness, annotate right in place, pin notes above every Space, and search text offline across 9 languages.
+      <section class="masthead">
+        <img class="masthead-icon" src="./assets/snippy-icon.png" alt="Snippy for macOS icon" width="76" height="76" />
+        <div>
+          <p class="masthead-meta">Version 1.3.0 · Apple Silicon · macOS 14+</p>
+          <h1>Snippy Support</h1>
+          <p class="lead">
+            Reference guide, keyboard shortcuts, and direct developer support for Snippy — native on-device screenshots, in-place markup, floating desktop pins, and 9-language offline OCR.
           </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:manao290495@gmail.com?subject=Snippy%20for%20macOS%20Support">Contact Support</a>
-            <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:manao290495@gmail.com?subject=Snippy%20for%20macOS%20Support">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Email Support
+            </a>
+            <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
           </div>
         </div>
+      </section>
 
-        <aside class="studio-card" aria-label="Interactive toolbar theme preview">
-          <div>
-            <div class="studio-label">11 Curated Toolbar Themes</div>
-            <div class="mock-toolbar" role="img" aria-label="Snippy floating capture toolbar preview">
-              <span class="mock-tool is-active">Smart</span>
-              <span class="mock-tool">Edit</span>
-              <span class="mock-tool">Pin</span>
-              <span class="mock-tool">OCR</span>
-              <span class="mock-tool">Copy</span>
-            </div>
-            <div class="swatch-row">
-              <span class="swatch-caption">Preview accent</span>
-              <div class="swatches" role="radiogroup" aria-label="Toolbar accent color">
-                <label title="Sapphire"><input type="radio" name="theme" id="theme-sapphire" checked /><span class="swatch-dot swatch-sapphire"></span></label>
-                <label title="Iris"><input type="radio" name="theme" id="theme-iris" /><span class="swatch-dot swatch-iris"></span></label>
-                <label title="Emerald"><input type="radio" name="theme" id="theme-emerald" /><span class="swatch-dot swatch-emerald"></span></label>
-                <label title="Rose"><input type="radio" name="theme" id="theme-rose" /><span class="swatch-dot swatch-rose"></span></label>
-                <label title="Amber"><input type="radio" name="theme" id="theme-amber" /><span class="swatch-dot swatch-amber"></span></label>
+      <section class="section" aria-labelledby="spec-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="spec-heading">Workflow &amp; Default Shortcuts</h2>
+        </div>
+
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>Smart Capture &amp; Loupe</dt>
+            <dd>
+              Freeze displays at full Retina resolution with smart region detection and window snapping. Toggle the <strong>15×15 Pixel Loupe</strong> to inspect individual pixels and press <kbd>C</kbd> to copy the exact <code>#HEX</code> color.
+              <div class="shortcut-strip">
+                <span class="shortcut-item"><kbd>⌃⇧A</kbd> Area</span>
+                <span class="shortcut-item"><kbd>⌃⇧W</kbd> Window</span>
+                <span class="shortcut-item"><kbd>⌃⇧F</kbd> Full Screen</span>
+                <span class="shortcut-item"><kbd>⌃⇧L</kbd> Scrolling</span>
               </div>
-            </div>
+            </dd>
           </div>
 
-          <div class="studio-specs">
-            <div>
-              <span class="spec-num">9</span>
-              <span class="spec-name">Offline OCR langs</span>
-            </div>
-            <div>
-              <span class="spec-num">0</span>
-              <span class="spec-name">Cloud uploads</span>
-            </div>
-            <div>
-              <span class="spec-num">$9.99</span>
-              <span class="spec-name">One-time Pro</span>
-            </div>
+          <div class="spec-row">
+            <dt>In-Place Markup</dt>
+            <dd>
+              Annotate directly on the captured selection without opening separate editor windows: lossless crop and rotate, numbered step badges, 5 arrow styles, 5 shape presets, 7 text callout pills, pixelate/Gaussian mosaic redaction, and full <kbd>⌘Z</kbd> undo/redo.
+            </dd>
           </div>
-        </aside>
+
+          <div class="spec-row">
+            <dt>Recent Recall &amp; OCR</dt>
+            <dd>
+              Switch between the Dock-style <strong>Arc Fan</strong> and right-edge <strong>Blue Rail</strong> preview slider via <kbd>⌃⇧R</kbd> or a configurable Hot Corner. Start typing immediately to search recognized text offline across <strong>EN · 简 · 繁 · 日 · FR · ES · RU · ไทย · عربي</strong>.
+            </dd>
+          </div>
+
+          <div class="spec-row">
+            <dt>Floating Desktop Pins</dt>
+            <dd>
+              Pin any capture above active windows across macOS Spaces. Adjust zoom with scroll or trackpad pinch, dial opacity from <strong>0–100%</strong>, or double-click a pin to collapse it into a minimal dot.
+            </dd>
+          </div>
+
+          <div class="spec-row">
+            <dt>Themes &amp; Sandbox</dt>
+            <dd>
+              Customize floating toolbars with <strong>11 color themes</strong> and <strong>4 official app icons</strong> (Sapphire &amp; Pearl). Global hotkeys use native macOS Carbon Hotkeys inside the App Sandbox—no Accessibility prompt required.
+            </dd>
+          </div>
+        </dl>
       </section>
 
-      <section class="support-card" aria-labelledby="support-heading">
-        <div class="support-meta">
-          <h2 id="support-heading">Direct Developer Support</h2>
-          <p>
-            Need help with permissions, shortcuts, or a StoreKit purchase? Email us anytime with your macOS version, Mac model, and Snippy version from <em>Preferences → About</em>.
-          </p>
+      <section class="section" aria-labelledby="faq-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
         </div>
-        <a class="email-chip" href="mailto:manao290495@gmail.com?subject=Snippy%20Support%20Request">
-          manao290495@gmail.com
-        </a>
-      </section>
 
-      <section class="bento-grid" aria-label="Core capabilities">
-        <article class="card">
-          <h2>Smart Capture &amp; 15×15 Pixel Loupe</h2>
-          <p>
-            Freeze the display at full Retina resolution with window and UI element snapping. Toggle the color loupe anytime to inspect pixels and press <kbd>C</kbd> to copy exact <kbd>#HEX</kbd> values.
-          </p>
-          <div class="pill-list">
-            <span class="pill">Region · Window · Full Screen</span>
-            <span class="pill">Scrolling Capture</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <h2>In-Place Annotation</h2>
-          <p>
-            No detached editor windows. Mark up directly over your frozen capture with lossless crop/rotate, numbered step badges, 5 arrow styles, 5 shape presets, 7 text callouts, and pixelate/Gaussian redaction.
-          </p>
-          <div class="pill-list">
-            <span class="pill">⌘Z Full Undo &amp; Redo</span>
-            <span class="pill">Instant Save or Copy</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <h2>Arc Fan &amp; Blue Rail Recall</h2>
-          <p>
-            Switch between the Dock-style <strong>Arc Fan</strong> and the right-edge <strong>Blue Rail</strong> preview slider. Start typing immediately to filter cached captures by recognized text—completely offline.
-          </p>
-          <div class="pill-list">
-            <span class="pill">On-device PP-OCRv5</span>
-            <span class="pill">EN · 简 · 繁 · 日 · FR · ES · RU · ไทย · عربي</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <h2>Floating Desktop Pins</h2>
-          <p>
-            Keep reference screenshots, API docs, or design tokens pinned cleanly above active windows with scroll/pinch zoom, a <kbd>0–100%</kbd> opacity slider, and double-click collapse to a tiny dot.
-          </p>
-          <div class="pill-list">
-            <span class="pill">All Desktop Spaces</span>
-            <span class="pill">App Sandboxed</span>
-          </div>
-        </article>
-      </section>
-
-      <section class="faq-section" aria-labelledby="faq-heading">
-        <h2 class="section-heading" id="faq-heading">Frequently Asked Questions</h2>
-        <div class="accordion-group">
+        <div class="accordion">
           <details open>
-            <summary>How do I enable Screen Recording permission on macOS?</summary>
-            <div class="faq-body">
-              <p>Open <strong>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</strong> and turn on <strong>Snippy</strong>.</p>
-              <p>Because Snippy registers global shortcuts using native Carbon Hotkeys, it does <strong>not</strong> ask for Accessibility permission.</p>
+            <summary>How do I enable Screen Recording permission?</summary>
+            <div class="faq-answer">
+              <p>Open <strong>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</strong> and enable the toggle for <strong>Snippy</strong>.</p>
+              <p>Snippy registers global shortcuts with native Carbon Hotkeys, so it never prompts for Accessibility permission.</p>
             </div>
           </details>
 
           <details>
-            <summary>How do I restore my Snippy Pro lifetime unlock on another Mac?</summary>
-            <div class="faq-body">
-              <p>Make sure you are signed into the Mac App Store with the same Apple Account you used to purchase Snippy Pro, open <strong>Snippy → Preferences → About</strong>, and click <strong>Restore Purchases</strong>.</p>
-              <p>Family Sharing is supported for Snippy Pro Lifetime (<code>com.snippy.mac.pro.lifetime</code>).</p>
+            <summary>How do I restore Snippy Pro on another Mac?</summary>
+            <div class="faq-answer">
+              <p>Sign in to the Mac App Store using the same Apple Account used for purchase, open <strong>Snippy → Preferences → About</strong>, and click <strong>Restore Purchases</strong>.</p>
+              <p><strong>Snippy Pro Lifetime</strong> (<code>com.snippy.mac.pro.lifetime</code>) supports Apple Family Sharing.</p>
             </div>
           </details>
 
           <details>
-            <summary>What is included for free vs. Snippy Pro ($9.99 one-time)?</summary>
-            <div class="faq-body">
-              <p>The free core includes area, window, and full-screen capture, essential in-place annotations, 3 pinned screenshots, basic scrolling capture, and 3-item recent history.</p>
-              <p>Upgrading to <strong>Snippy Pro</strong> with a single one-time payment unlocks unlimited offline OCR, unlimited pins and scrolling capture, 15-item shelf history with favorite locking, and all 11 toolbar themes &amp; 4 official app icons—with no subscription.</p>
+            <summary>What is included in the free core vs. Snippy Pro ($9.99)?</summary>
+            <div class="faq-answer">
+              <p>The free core includes region, window, and full-screen capture, essential in-place annotations, up to 3 desktop pins, basic scrolling capture, and a 3-item recent history.</p>
+              <p><strong>Snippy Pro</strong> is a one-time purchase (no subscription) unlocking unlimited offline OCR searches, unlimited pins and scrolling captures, a 15-item shelf with favorite locking, and all 11 toolbar themes &amp; 4 app icons.</p>
             </div>
           </details>
 
           <details>
-            <summary>Are my screenshots or OCR results ever uploaded to a server?</summary>
-            <div class="faq-body">
-              <p>Never. Snippy runs strictly inside the macOS App Sandbox and processes every screenshot, pin, annotation, and OCR scan locally on your Apple Silicon Mac. Recent captures are cached only on your Mac and expire automatically after 24 hours unless locked as a favorite.</p>
+            <summary>Are screenshots or recognized text sent over the internet?</summary>
+            <div class="faq-answer">
+              <p>No. Every capture, annotation, and PP-OCRv5 recognition pass runs strictly locally inside the macOS App Sandbox. Unpinned shelf captures automatically expire after 24 hours, or immediately when cleared.</p>
             </div>
           </details>
 
           <details>
             <summary>How do I request a refund for an in-app purchase?</summary>
-            <div class="faq-body">
-              <p>All payments and billing are processed securely by Apple via StoreKit 2. You can request a refund directly inside <strong>Snippy → Preferences → About → Request a Refund…</strong> or anytime at <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</p>
+            <div class="faq-answer">
+              <p>All payments are handled directly by Apple through StoreKit 2. You can submit a refund request inside <strong>Snippy → Preferences → About → Request a Refund…</strong> or online at <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</p>
             </div>
           </details>
+        </div>
+      </section>
+
+      <section class="section section-last" aria-labelledby="contact-heading">
+        <div class="contact-box">
+          <div class="contact-copy">
+            <h2 id="contact-heading">Still need help?</h2>
+            <p>Include your macOS version, Mac model, and Snippy build from <em>Preferences → About</em> when writing in.</p>
+          </div>
+          <a class="mail-pill" href="mailto:manao290495@gmail.com?subject=Snippy%20Support%20Request">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            manao290495@gmail.com
+          </a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>© 2026 Snippy for macOS. All rights reserved.</span>
-      <div class="footer-links">
+      <span>© 2026 Snippy for macOS</span>
+      <div class="footer-nav">
         <a href="./privacy.html">Privacy Policy</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>
         <a href="mailto:manao290495@gmail.com">manao290495@gmail.com</a>
